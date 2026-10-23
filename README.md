@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rohantarke18/rohantarke18/main/banner1.png" alt="Rohan Tarke Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/dravexel/dravexel/main/banner1.png" alt="Rohan Tarke Banner" width="100%" />
 </div>
 
 <br>
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=rohantarke18&label=Profile%20Views&color=7aa2f7&style=for-the-badge&labelColor=1a1b27" />
+<img src="https://komarev.com/ghpvc/?username=dravexel&label=Profile%20Views&color=7aa2f7&style=for-the-badge&labelColor=1a1b27" />
 
 </div>
 
@@ -48,14 +48,14 @@
   <tr>
     <td width="50%" align="center">
       <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rohantarke18&theme=tokyonight"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dravexel&theme=tokyonight"
         alt="GitHub Stats"
         width="100%"
       />
     </td>
     <td width="50%" align="center">
       <img
-        src="https://streak-stats.demolab.com/?user=rohantarke18&theme=tokyonight&hide_border=true&border_radius=10"
+        src="https://streak-stats.demolab.com/?user=dravexel&theme=tokyonight&hide_border=true&border_radius=10"
         alt="GitHub Streak"
         width="100%"
       />
@@ -81,7 +81,7 @@
 <div align="center">
 
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=rohantarke18&theme=tokyo-night&hide_border=true&area=true&height=250&custom_title=Rohan%27s%20Contribution%20Graph"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=dravexel&theme=tokyo-night&hide_border=true&area=true&height=250&custom_title=Rohan%27s%20Contribution%20Graph"
   alt="Contribution Activity"
   width="100%"
 />
@@ -97,7 +97,7 @@
     <td width="50%" align="center">
       <h3>Top Languages by Repo</h3>
       <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rohantarke18&theme=tokyonight"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dravexel&theme=tokyonight"
         alt="Languages by Repository"
         width="100%"
       />
@@ -105,7 +105,7 @@
     <td width="50%" align="center">
       <h3>Top Languages by Commit</h3>
       <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rohantarke18&theme=tokyonight"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dravexel&theme=tokyonight"
         alt="Languages by Commit"
         width="100%"
       />
@@ -115,7 +115,7 @@
     <td width="50%" align="center">
       <h3>Profile Details</h3>
       <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohantarke18&theme=tokyonight"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dravexel&theme=tokyonight"
         alt="Profile Details"
         width="100%"
       />
@@ -123,7 +123,7 @@
     <td width="50%" align="center">
       <h3>Productive Time</h3>
       <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rohantarke18&theme=tokyonight&utcOffset=5.5"
+        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dravexel&theme=tokyonight&utcOffset=5.5"
         alt="Productive Time"
         width="100%"
       />
@@ -137,4 +137,4 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=100&section=footer" width="100%" />
 
-</div>
+</div>++
