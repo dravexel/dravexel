@@ -8,9 +8,6 @@
 
 <div align="center">
 
-<a href="https://rohantarke-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=vercel&logoColor=7aa2f7" />
-</a>
 
 <a href="https://www.linkedin.com/in/rohan-tarke-bb9722371/">
 <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" />
